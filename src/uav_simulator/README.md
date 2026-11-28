@@ -15,7 +15,7 @@ To install the non-PX4 simulator, please follow the standard catkin package make
 sudo apt-get install ros-[melodic/noetic]-mavros* # this package depends on mavros related ROS packages
 git clone https://github.com/Zhefan-Xu/uav_simulator.git
 
-cd ~/catkin_ws
+cd ~/UAV_SITL
 catkin_make
 ```
 

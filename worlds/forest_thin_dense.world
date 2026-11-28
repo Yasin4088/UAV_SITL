@@ -17,7 +17,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6580441917452821 0.6580441917452821 0.6580441917452821</scale>
             </mesh>
           </geometry>
@@ -25,7 +25,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6580441917452821 0.6580441917452821 0.6580441917452821</scale>
             </mesh>
           </geometry>
@@ -37,7 +37,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.7164997188952191 0.7164997188952191 0.7164997188952191</scale>
             </mesh>
           </geometry>
@@ -45,7 +45,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.7164997188952191 0.7164997188952191 0.7164997188952191</scale>
             </mesh>
           </geometry>
@@ -57,7 +57,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.375350756505952 0.375350756505952 0.375350756505952</scale>
             </mesh>
           </geometry>
@@ -65,7 +65,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.375350756505952 0.375350756505952 0.375350756505952</scale>
             </mesh>
           </geometry>
@@ -77,7 +77,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9154018420692638 0.9154018420692638 0.9154018420692638</scale>
             </mesh>
           </geometry>
@@ -85,7 +85,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9154018420692638 0.9154018420692638 0.9154018420692638</scale>
             </mesh>
           </geometry>
@@ -97,7 +97,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.3515911330442255 0.3515911330442255 0.3515911330442255</scale>
             </mesh>
           </geometry>
@@ -105,7 +105,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.3515911330442255 0.3515911330442255 0.3515911330442255</scale>
             </mesh>
           </geometry>
@@ -117,7 +117,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.8289641983580409 0.8289641983580409 0.8289641983580409</scale>
             </mesh>
           </geometry>
@@ -125,7 +125,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.8289641983580409 0.8289641983580409 0.8289641983580409</scale>
             </mesh>
           </geometry>
@@ -137,7 +137,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.6516106678818523 0.6516106678818523 0.6516106678818523</scale>
             </mesh>
           </geometry>
@@ -145,7 +145,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.6516106678818523 0.6516106678818523 0.6516106678818523</scale>
             </mesh>
           </geometry>
@@ -157,7 +157,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.6816763527961025 0.6816763527961025 0.6816763527961025</scale>
             </mesh>
           </geometry>
@@ -165,7 +165,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.6816763527961025 0.6816763527961025 0.6816763527961025</scale>
             </mesh>
           </geometry>
@@ -177,7 +177,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.3942580695332744 0.3942580695332744 0.3942580695332744</scale>
             </mesh>
           </geometry>
@@ -185,7 +185,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.3942580695332744 0.3942580695332744 0.3942580695332744</scale>
             </mesh>
           </geometry>
@@ -197,7 +197,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6181499036709714 0.6181499036709714 0.6181499036709714</scale>
             </mesh>
           </geometry>
@@ -205,7 +205,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6181499036709714 0.6181499036709714 0.6181499036709714</scale>
             </mesh>
           </geometry>
@@ -217,7 +217,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.645801359849796 0.645801359849796 0.645801359849796</scale>
             </mesh>
           </geometry>
@@ -225,7 +225,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.645801359849796 0.645801359849796 0.645801359849796</scale>
             </mesh>
           </geometry>
@@ -237,7 +237,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.4714184870129211 0.4714184870129211 0.4714184870129211</scale>
             </mesh>
           </geometry>
@@ -245,7 +245,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.4714184870129211 0.4714184870129211 0.4714184870129211</scale>
             </mesh>
           </geometry>
@@ -257,7 +257,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7567026844922929 0.7567026844922929 0.7567026844922929</scale>
             </mesh>
           </geometry>
@@ -265,7 +265,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7567026844922929 0.7567026844922929 0.7567026844922929</scale>
             </mesh>
           </geometry>
@@ -277,7 +277,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.41973190771585644 0.41973190771585644 0.41973190771585644</scale>
             </mesh>
           </geometry>
@@ -285,7 +285,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.41973190771585644 0.41973190771585644 0.41973190771585644</scale>
             </mesh>
           </geometry>
@@ -297,7 +297,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4464442433260021 0.4464442433260021 0.4464442433260021</scale>
             </mesh>
           </geometry>
@@ -305,7 +305,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4464442433260021 0.4464442433260021 0.4464442433260021</scale>
             </mesh>
           </geometry>
@@ -317,7 +317,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.628102466866802 0.628102466866802 0.628102466866802</scale>
             </mesh>
           </geometry>
@@ -325,7 +325,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.628102466866802 0.628102466866802 0.628102466866802</scale>
             </mesh>
           </geometry>
@@ -337,7 +337,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.4923599135336512 0.4923599135336512 0.4923599135336512</scale>
             </mesh>
           </geometry>
@@ -345,7 +345,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.4923599135336512 0.4923599135336512 0.4923599135336512</scale>
             </mesh>
           </geometry>
@@ -357,7 +357,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.8821500486027878 0.8821500486027878 0.8821500486027878</scale>
             </mesh>
           </geometry>
@@ -365,7 +365,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.8821500486027878 0.8821500486027878 0.8821500486027878</scale>
             </mesh>
           </geometry>
@@ -377,7 +377,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.3475832946612868 0.3475832946612868 0.3475832946612868</scale>
             </mesh>
           </geometry>
@@ -385,7 +385,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.3475832946612868 0.3475832946612868 0.3475832946612868</scale>
             </mesh>
           </geometry>
@@ -397,7 +397,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7345447976647629 0.7345447976647629 0.7345447976647629</scale>
             </mesh>
           </geometry>
@@ -405,7 +405,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7345447976647629 0.7345447976647629 0.7345447976647629</scale>
             </mesh>
           </geometry>
@@ -417,7 +417,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7121958199859366 0.7121958199859366 0.7121958199859366</scale>
             </mesh>
           </geometry>
@@ -425,7 +425,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7121958199859366 0.7121958199859366 0.7121958199859366</scale>
             </mesh>
           </geometry>
@@ -437,7 +437,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8422173931944286 0.8422173931944286 0.8422173931944286</scale>
             </mesh>
           </geometry>
@@ -445,7 +445,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8422173931944286 0.8422173931944286 0.8422173931944286</scale>
             </mesh>
           </geometry>
@@ -457,7 +457,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.6261856341823291 0.6261856341823291 0.6261856341823291</scale>
             </mesh>
           </geometry>
@@ -465,7 +465,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.6261856341823291 0.6261856341823291 0.6261856341823291</scale>
             </mesh>
           </geometry>
@@ -477,7 +477,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4828394211343576 0.4828394211343576 0.4828394211343576</scale>
             </mesh>
           </geometry>
@@ -485,7 +485,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4828394211343576 0.4828394211343576 0.4828394211343576</scale>
             </mesh>
           </geometry>
@@ -497,7 +497,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.776892989651299 0.776892989651299 0.776892989651299</scale>
             </mesh>
           </geometry>
@@ -505,7 +505,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.776892989651299 0.776892989651299 0.776892989651299</scale>
             </mesh>
           </geometry>
@@ -517,7 +517,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9549653779248048 0.9549653779248048 0.9549653779248048</scale>
             </mesh>
           </geometry>
@@ -525,7 +525,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9549653779248048 0.9549653779248048 0.9549653779248048</scale>
             </mesh>
           </geometry>
@@ -537,7 +537,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6590679780666815 0.6590679780666815 0.6590679780666815</scale>
             </mesh>
           </geometry>
@@ -545,7 +545,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6590679780666815 0.6590679780666815 0.6590679780666815</scale>
             </mesh>
           </geometry>
@@ -557,7 +557,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.5270014161670635 0.5270014161670635 0.5270014161670635</scale>
             </mesh>
           </geometry>
@@ -565,7 +565,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.5270014161670635 0.5270014161670635 0.5270014161670635</scale>
             </mesh>
           </geometry>
@@ -577,7 +577,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8041370553241927 0.8041370553241927 0.8041370553241927</scale>
             </mesh>
           </geometry>
@@ -585,7 +585,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8041370553241927 0.8041370553241927 0.8041370553241927</scale>
             </mesh>
           </geometry>
@@ -597,7 +597,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.32853072367775427 0.32853072367775427 0.32853072367775427</scale>
             </mesh>
           </geometry>
@@ -605,7 +605,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.32853072367775427 0.32853072367775427 0.32853072367775427</scale>
             </mesh>
           </geometry>
@@ -617,7 +617,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.8116963554693164 0.8116963554693164 0.8116963554693164</scale>
             </mesh>
           </geometry>
@@ -625,7 +625,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.8116963554693164 0.8116963554693164 0.8116963554693164</scale>
             </mesh>
           </geometry>
@@ -637,7 +637,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.5742974528836915 0.5742974528836915 0.5742974528836915</scale>
             </mesh>
           </geometry>
@@ -645,7 +645,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.5742974528836915 0.5742974528836915 0.5742974528836915</scale>
             </mesh>
           </geometry>
@@ -657,7 +657,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.7969221846575776 0.7969221846575776 0.7969221846575776</scale>
             </mesh>
           </geometry>
@@ -665,7 +665,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.7969221846575776 0.7969221846575776 0.7969221846575776</scale>
             </mesh>
           </geometry>
@@ -677,7 +677,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.8011116115587138 0.8011116115587138 0.8011116115587138</scale>
             </mesh>
           </geometry>
@@ -685,7 +685,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.8011116115587138 0.8011116115587138 0.8011116115587138</scale>
             </mesh>
           </geometry>
@@ -697,7 +697,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.8850097441918579 0.8850097441918579 0.8850097441918579</scale>
             </mesh>
           </geometry>
@@ -705,7 +705,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.8850097441918579 0.8850097441918579 0.8850097441918579</scale>
             </mesh>
           </geometry>
@@ -717,7 +717,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.8906973973728256 0.8906973973728256 0.8906973973728256</scale>
             </mesh>
           </geometry>
@@ -725,7 +725,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.8906973973728256 0.8906973973728256 0.8906973973728256</scale>
             </mesh>
           </geometry>
@@ -737,7 +737,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7051076856060821 0.7051076856060821 0.7051076856060821</scale>
             </mesh>
           </geometry>
@@ -745,7 +745,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7051076856060821 0.7051076856060821 0.7051076856060821</scale>
             </mesh>
           </geometry>
@@ -757,7 +757,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.3962916541285573 0.3962916541285573 0.3962916541285573</scale>
             </mesh>
           </geometry>
@@ -765,7 +765,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.3962916541285573 0.3962916541285573 0.3962916541285573</scale>
             </mesh>
           </geometry>
@@ -777,7 +777,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.5128240260614614 0.5128240260614614 0.5128240260614614</scale>
             </mesh>
           </geometry>
@@ -785,7 +785,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.5128240260614614 0.5128240260614614 0.5128240260614614</scale>
             </mesh>
           </geometry>
@@ -797,7 +797,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.7303075167882455 0.7303075167882455 0.7303075167882455</scale>
             </mesh>
           </geometry>
@@ -805,7 +805,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.7303075167882455 0.7303075167882455 0.7303075167882455</scale>
             </mesh>
           </geometry>
@@ -817,7 +817,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.9618512159155328 0.9618512159155328 0.9618512159155328</scale>
             </mesh>
           </geometry>
@@ -825,7 +825,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.9618512159155328 0.9618512159155328 0.9618512159155328</scale>
             </mesh>
           </geometry>
@@ -837,7 +837,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.7629115426285168 0.7629115426285168 0.7629115426285168</scale>
             </mesh>
           </geometry>
@@ -845,7 +845,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.7629115426285168 0.7629115426285168 0.7629115426285168</scale>
             </mesh>
           </geometry>
@@ -857,7 +857,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.395412296665947 0.395412296665947 0.395412296665947</scale>
             </mesh>
           </geometry>
@@ -865,7 +865,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.395412296665947 0.395412296665947 0.395412296665947</scale>
             </mesh>
           </geometry>
@@ -877,7 +877,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.6342307445421356 0.6342307445421356 0.6342307445421356</scale>
             </mesh>
           </geometry>
@@ -885,7 +885,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.6342307445421356 0.6342307445421356 0.6342307445421356</scale>
             </mesh>
           </geometry>
@@ -897,7 +897,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.7718435346752949 0.7718435346752949 0.7718435346752949</scale>
             </mesh>
           </geometry>
@@ -905,7 +905,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.7718435346752949 0.7718435346752949 0.7718435346752949</scale>
             </mesh>
           </geometry>
@@ -917,7 +917,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.4900291127999249 0.4900291127999249 0.4900291127999249</scale>
             </mesh>
           </geometry>
@@ -925,7 +925,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.4900291127999249 0.4900291127999249 0.4900291127999249</scale>
             </mesh>
           </geometry>
@@ -937,7 +937,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6253543331942423 0.6253543331942423 0.6253543331942423</scale>
             </mesh>
           </geometry>
@@ -945,7 +945,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6253543331942423 0.6253543331942423 0.6253543331942423</scale>
             </mesh>
           </geometry>
@@ -957,7 +957,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.488213037154849 0.488213037154849 0.488213037154849</scale>
             </mesh>
           </geometry>
@@ -965,7 +965,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.488213037154849 0.488213037154849 0.488213037154849</scale>
             </mesh>
           </geometry>
@@ -977,7 +977,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.4262068520622351 0.4262068520622351 0.4262068520622351</scale>
             </mesh>
           </geometry>
@@ -985,7 +985,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.4262068520622351 0.4262068520622351 0.4262068520622351</scale>
             </mesh>
           </geometry>
@@ -997,7 +997,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.3341091995468262 0.3341091995468262 0.3341091995468262</scale>
             </mesh>
           </geometry>
@@ -1005,7 +1005,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.3341091995468262 0.3341091995468262 0.3341091995468262</scale>
             </mesh>
           </geometry>
@@ -1017,7 +1017,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8736614805959191 0.8736614805959191 0.8736614805959191</scale>
             </mesh>
           </geometry>
@@ -1025,7 +1025,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8736614805959191 0.8736614805959191 0.8736614805959191</scale>
             </mesh>
           </geometry>
@@ -1037,7 +1037,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.9615586638743225 0.9615586638743225 0.9615586638743225</scale>
             </mesh>
           </geometry>
@@ -1045,7 +1045,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.9615586638743225 0.9615586638743225 0.9615586638743225</scale>
             </mesh>
           </geometry>
@@ -1057,7 +1057,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4259206062660337 0.4259206062660337 0.4259206062660337</scale>
             </mesh>
           </geometry>
@@ -1065,7 +1065,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4259206062660337 0.4259206062660337 0.4259206062660337</scale>
             </mesh>
           </geometry>
@@ -1077,7 +1077,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.6267508817822484 0.6267508817822484 0.6267508817822484</scale>
             </mesh>
           </geometry>
@@ -1085,7 +1085,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.6267508817822484 0.6267508817822484 0.6267508817822484</scale>
             </mesh>
           </geometry>
@@ -1097,7 +1097,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7171735228584881 0.7171735228584881 0.7171735228584881</scale>
             </mesh>
           </geometry>
@@ -1105,7 +1105,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.7171735228584881 0.7171735228584881 0.7171735228584881</scale>
             </mesh>
           </geometry>
@@ -1117,7 +1117,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6765971410536595 0.6765971410536595 0.6765971410536595</scale>
             </mesh>
           </geometry>
@@ -1125,7 +1125,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6765971410536595 0.6765971410536595 0.6765971410536595</scale>
             </mesh>
           </geometry>
@@ -1137,7 +1137,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7680972957546816 0.7680972957546816 0.7680972957546816</scale>
             </mesh>
           </geometry>
@@ -1145,7 +1145,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7680972957546816 0.7680972957546816 0.7680972957546816</scale>
             </mesh>
           </geometry>
@@ -1157,7 +1157,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.6742487717301127 0.6742487717301127 0.6742487717301127</scale>
             </mesh>
           </geometry>
@@ -1165,7 +1165,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.6742487717301127 0.6742487717301127 0.6742487717301127</scale>
             </mesh>
           </geometry>
@@ -1177,7 +1177,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.9335917685471629 0.9335917685471629 0.9335917685471629</scale>
             </mesh>
           </geometry>
@@ -1185,7 +1185,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.9335917685471629 0.9335917685471629 0.9335917685471629</scale>
             </mesh>
           </geometry>
@@ -1197,7 +1197,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.606058888457345 0.606058888457345 0.606058888457345</scale>
             </mesh>
           </geometry>
@@ -1205,7 +1205,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.606058888457345 0.606058888457345 0.606058888457345</scale>
             </mesh>
           </geometry>
@@ -1217,7 +1217,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7145322364941447 0.7145322364941447 0.7145322364941447</scale>
             </mesh>
           </geometry>
@@ -1225,7 +1225,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7145322364941447 0.7145322364941447 0.7145322364941447</scale>
             </mesh>
           </geometry>
@@ -1237,7 +1237,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.48402962529171556 0.48402962529171556 0.48402962529171556</scale>
             </mesh>
           </geometry>
@@ -1245,7 +1245,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.48402962529171556 0.48402962529171556 0.48402962529171556</scale>
             </mesh>
           </geometry>
@@ -1257,7 +1257,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.9744733794585922 0.9744733794585922 0.9744733794585922</scale>
             </mesh>
           </geometry>
@@ -1265,7 +1265,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.9744733794585922 0.9744733794585922 0.9744733794585922</scale>
             </mesh>
           </geometry>
@@ -1277,7 +1277,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.31697870793405064 0.31697870793405064 0.31697870793405064</scale>
             </mesh>
           </geometry>
@@ -1285,7 +1285,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.31697870793405064 0.31697870793405064 0.31697870793405064</scale>
             </mesh>
           </geometry>
@@ -1297,7 +1297,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.6642785513435518 0.6642785513435518 0.6642785513435518</scale>
             </mesh>
           </geometry>
@@ -1305,7 +1305,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.6642785513435518 0.6642785513435518 0.6642785513435518</scale>
             </mesh>
           </geometry>
@@ -1317,7 +1317,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.8707902690146678 0.8707902690146678 0.8707902690146678</scale>
             </mesh>
           </geometry>
@@ -1325,7 +1325,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.8707902690146678 0.8707902690146678 0.8707902690146678</scale>
             </mesh>
           </geometry>
@@ -1337,7 +1337,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.6824886438876044 0.6824886438876044 0.6824886438876044</scale>
             </mesh>
           </geometry>
@@ -1345,7 +1345,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.6824886438876044 0.6824886438876044 0.6824886438876044</scale>
             </mesh>
           </geometry>
@@ -1357,7 +1357,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.5746836045131811 0.5746836045131811 0.5746836045131811</scale>
             </mesh>
           </geometry>
@@ -1365,7 +1365,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.5746836045131811 0.5746836045131811 0.5746836045131811</scale>
             </mesh>
           </geometry>
@@ -1377,7 +1377,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8907237764046205 0.8907237764046205 0.8907237764046205</scale>
             </mesh>
           </geometry>
@@ -1385,7 +1385,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.8907237764046205 0.8907237764046205 0.8907237764046205</scale>
             </mesh>
           </geometry>
@@ -1397,7 +1397,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6607793563251942 0.6607793563251942 0.6607793563251942</scale>
             </mesh>
           </geometry>
@@ -1405,7 +1405,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6607793563251942 0.6607793563251942 0.6607793563251942</scale>
             </mesh>
           </geometry>
@@ -1417,7 +1417,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.9556053322686813 0.9556053322686813 0.9556053322686813</scale>
             </mesh>
           </geometry>
@@ -1425,7 +1425,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.9556053322686813 0.9556053322686813 0.9556053322686813</scale>
             </mesh>
           </geometry>
@@ -1437,7 +1437,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9508983007975678 0.9508983007975678 0.9508983007975678</scale>
             </mesh>
           </geometry>
@@ -1445,7 +1445,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9508983007975678 0.9508983007975678 0.9508983007975678</scale>
             </mesh>
           </geometry>
@@ -1457,7 +1457,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.6413856630807964 0.6413856630807964 0.6413856630807964</scale>
             </mesh>
           </geometry>
@@ -1465,7 +1465,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.6413856630807964 0.6413856630807964 0.6413856630807964</scale>
             </mesh>
           </geometry>
@@ -1477,7 +1477,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7687036984693794 0.7687036984693794 0.7687036984693794</scale>
             </mesh>
           </geometry>
@@ -1485,7 +1485,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7687036984693794 0.7687036984693794 0.7687036984693794</scale>
             </mesh>
           </geometry>
@@ -1497,7 +1497,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.4326466128913018 0.4326466128913018 0.4326466128913018</scale>
             </mesh>
           </geometry>
@@ -1505,7 +1505,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.4326466128913018 0.4326466128913018 0.4326466128913018</scale>
             </mesh>
           </geometry>
@@ -1517,7 +1517,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.3519782703059421 0.3519782703059421 0.3519782703059421</scale>
             </mesh>
           </geometry>
@@ -1525,7 +1525,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.3519782703059421 0.3519782703059421 0.3519782703059421</scale>
             </mesh>
           </geometry>
@@ -1537,7 +1537,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6724129869226547 0.6724129869226547 0.6724129869226547</scale>
             </mesh>
           </geometry>
@@ -1545,7 +1545,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree4.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree4.dae</uri>
               <scale>0.6724129869226547 0.6724129869226547 0.6724129869226547</scale>
             </mesh>
           </geometry>
@@ -1557,7 +1557,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.8304804687936511 0.8304804687936511 0.8304804687936511</scale>
             </mesh>
           </geometry>
@@ -1565,7 +1565,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree5.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree5.dae</uri>
               <scale>0.8304804687936511 0.8304804687936511 0.8304804687936511</scale>
             </mesh>
           </geometry>
@@ -1577,7 +1577,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.4059159281483258 0.4059159281483258 0.4059159281483258</scale>
             </mesh>
           </geometry>
@@ -1585,7 +1585,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.4059159281483258 0.4059159281483258 0.4059159281483258</scale>
             </mesh>
           </geometry>
@@ -1597,7 +1597,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.5357625940970216 0.5357625940970216 0.5357625940970216</scale>
             </mesh>
           </geometry>
@@ -1605,7 +1605,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.5357625940970216 0.5357625940970216 0.5357625940970216</scale>
             </mesh>
           </geometry>
@@ -1617,7 +1617,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.6234044517015238 0.6234044517015238 0.6234044517015238</scale>
             </mesh>
           </geometry>
@@ -1625,7 +1625,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.6234044517015238 0.6234044517015238 0.6234044517015238</scale>
             </mesh>
           </geometry>
@@ -1637,7 +1637,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6095243569786604 0.6095243569786604 0.6095243569786604</scale>
             </mesh>
           </geometry>
@@ -1645,7 +1645,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree1.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree1.dae</uri>
               <scale>0.6095243569786604 0.6095243569786604 0.6095243569786604</scale>
             </mesh>
           </geometry>
@@ -1657,7 +1657,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7064771346223638 0.7064771346223638 0.7064771346223638</scale>
             </mesh>
           </geometry>
@@ -1665,7 +1665,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7064771346223638 0.7064771346223638 0.7064771346223638</scale>
             </mesh>
           </geometry>
@@ -1677,7 +1677,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.9647635482836006 0.9647635482836006 0.9647635482836006</scale>
             </mesh>
           </geometry>
@@ -1685,7 +1685,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.9647635482836006 0.9647635482836006 0.9647635482836006</scale>
             </mesh>
           </geometry>
@@ -1697,7 +1697,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4236311911591284 0.4236311911591284 0.4236311911591284</scale>
             </mesh>
           </geometry>
@@ -1705,7 +1705,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.4236311911591284 0.4236311911591284 0.4236311911591284</scale>
             </mesh>
           </geometry>
@@ -1717,7 +1717,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7645064489494918 0.7645064489494918 0.7645064489494918</scale>
             </mesh>
           </geometry>
@@ -1725,7 +1725,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.7645064489494918 0.7645064489494918 0.7645064489494918</scale>
             </mesh>
           </geometry>
@@ -1737,7 +1737,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.44729290804921273 0.44729290804921273 0.44729290804921273</scale>
             </mesh>
           </geometry>
@@ -1745,7 +1745,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.44729290804921273 0.44729290804921273 0.44729290804921273</scale>
             </mesh>
           </geometry>
@@ -1757,7 +1757,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.5173373237588693 0.5173373237588693 0.5173373237588693</scale>
             </mesh>
           </geometry>
@@ -1765,7 +1765,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree3.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree3.dae</uri>
               <scale>0.5173373237588693 0.5173373237588693 0.5173373237588693</scale>
             </mesh>
           </geometry>
@@ -1777,7 +1777,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9809293547414921 0.9809293547414921 0.9809293547414921</scale>
             </mesh>
           </geometry>
@@ -1785,7 +1785,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree2.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree2.dae</uri>
               <scale>0.9809293547414921 0.9809293547414921 0.9809293547414921</scale>
             </mesh>
           </geometry>
@@ -1797,7 +1797,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.9958853178431777 0.9958853178431777 0.9958853178431777</scale>
             </mesh>
           </geometry>
@@ -1805,7 +1805,7 @@
         <collision name="collision">
           <geometry>
             <mesh>
-              <uri>file:///home/robot/catkin_ws/worlds/models/forest_gen_low_res/Tree6.dae</uri>
+              <uri>file:///home/robot/UAV_SITL/worlds/models/forest_gen_low_res/Tree6.dae</uri>
               <scale>0.9958853178431777 0.9958853178431777 0.9958853178431777</scale>
             </mesh>
           </geometry>
